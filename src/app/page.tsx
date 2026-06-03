@@ -83,19 +83,19 @@ export default function Home() {
             <motion.div 
               animate={{ y: [0, -10, 0] }}
               transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
-              className="absolute -top-6 -right-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3"
+              className="absolute top-2 right-2 sm:-top-6 sm:-right-6 bg-white p-2.5 sm:p-4 rounded-xl sm:rounded-2xl shadow-xl flex items-center gap-2 sm:gap-3"
             >
-              <div className="bg-secondary/20 p-2 rounded-full"><Star className="text-secondary" /></div>
-              <span className="font-bold text-sm">Rated 5 Stars</span>
+              <div className="bg-secondary/20 p-1.5 sm:p-2 rounded-full"><Star className="text-secondary w-4 h-4 sm:w-5 sm:h-5" /></div>
+              <span className="font-bold text-xs sm:text-sm whitespace-nowrap">Rated 5 Stars</span>
             </motion.div>
-            
+		
             <motion.div 
               animate={{ y: [0, 10, 0] }}
               transition={{ repeat: Infinity, duration: 4, ease: "easeInOut", delay: 1 }}
-              className="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-3"
+              className="absolute bottom-2 left-2 sm:-bottom-6 sm:-left-6 bg-white p-2.5 sm:p-4 rounded-xl sm:rounded-2xl shadow-xl flex items-center gap-2 sm:gap-3"
             >
-              <div className="bg-accent/20 p-2 rounded-full"><Shield className="text-accent" /></div>
-              <span className="font-bold text-sm">100% Safe Space</span>
+              <div className="bg-accent/20 p-1.5 sm:p-2 rounded-full"><Shield className="text-accent w-4 h-4 sm:w-5 sm:h-5" /></div>
+              <span className="font-bold text-xs sm:text-sm whitespace-nowrap">100% Safe Space</span>
             </motion.div>
           </motion.div>
         </div>
