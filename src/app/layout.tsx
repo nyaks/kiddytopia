@@ -15,7 +15,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Kiddytopia | Where Learning, Play, and Adventure Come Together",
-  description: "A children's play center, activity hub, and play café founded by Dr. Yvonne Nyakeri, a pediatric neurologist, providing safe, engaging, and developmentally enriching experiences.",
+  description: "A children's play center, activity hub, and play café providing safe, engaging, and enriching experiences where children can play, learn, and thrive.",
 };
 
 export default function RootLayout({

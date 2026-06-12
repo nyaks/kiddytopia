@@ -52,7 +52,7 @@ export default function Home() {
               <span className="text-secondary">Learning</span> &amp; <span className="text-accent">Adventure</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto md:mx-0">
-              Where every child&apos;s playtime is a safe, expertly designed journey into imagination. Founded by a Pediatric Neurologist to nurture growing minds.
+              Where every child's playtime is a safe, engaging journey into imagination, creativity, and adventure.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
               <button className="bg-primary text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-primary/90 transition shadow-xl shadow-primary/30 flex items-center justify-center gap-2">
@@ -107,7 +107,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {[
               { icon: <Shield className="w-8 h-8 text-accent" />, title: "Safe & Secure", desc: "Premium hygiene & safety protocols" },
-              { icon: <Brain className="w-8 h-8 text-primary" />, title: "Expert Designed", desc: "Neurologist-approved play areas" },
+              { icon: <Brain className="w-8 h-8 text-primary" />, title: "Expert Designed", desc: "Thoughtfully designed play areas" },
               { icon: <Coffee className="w-8 h-8 text-secondary" />, title: "Play Café", desc: "Relaxing zone for parents" },
               { icon: <Calendar className="w-8 h-8 text-green-500" />, title: "Events & Parties", desc: "Unforgettable birthday packages" }
             ].map((item, i) => (
@@ -130,26 +130,29 @@ export default function Home() {
             <div className="w-48 h-48 md:w-64 md:h-64 rounded-full bg-blue-100 flex-shrink-0 overflow-hidden relative border-8 border-primary/10">
                <Image 
                  src="https://images.unsplash.com/photo-1594824432258-20d0f507b94d?q=80&w=2070&auto=format&fit=crop"
-                 alt="Dr. Yvonne Nyakeri"
+                 alt="Yvonne Nyakeri, Founder of Kiddytopia"
                  fill
                  className="object-cover"
                />
             </div>
             <div>
-              <h2 className="text-3xl font-bold mb-2">Meet Our Founder</h2>
-              <h3 className="text-2xl text-primary font-heading font-semibold mb-2">Dr. Yvonne Nyakeri</h3>
-              <p className="inline-block bg-accent/10 text-accent font-semibold px-4 py-1 rounded-full text-sm mb-6">
-                Pediatric Neurologist
+              <h2 className="text-3xl font-bold mb-2">Meet the Founder</h2>
+              <h3 className="text-2xl text-primary font-heading font-semibold mb-4">Yvonne Nyakeri</h3>
+              <p className="text-lg text-gray-600 mb-4 font-medium">
+                Hello, I'm Yvonne, the founder of Kiddytopia.
               </p>
-              <p className="text-lg text-gray-600 mb-6 italic">
-                &quot;Kiddytopia was founded with a vision of creating safe, enriching environments where children can learn, explore, and thrive through play.&quot;
+              <p className="text-lg text-gray-600 mb-4">
+                Kiddytopia was born from a passion for creating safe, engaging, and enriching spaces where children can play, learn, and thrive. I believe that play is an essential part of childhood development, helping children build confidence, creativity, social skills, and independence.
+              </p>
+              <p className="text-lg text-gray-600 mb-6">
+                Our goal is to provide families with a welcoming environment where children can explore freely while parents enjoy peace of mind knowing their little ones are in a safe and stimulating space. Every aspect of Kiddytopia has been thoughtfully designed to support fun, learning, and meaningful family experiences.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <div className="flex items-center gap-2 text-gray-700">
                   <Heart className="text-accent w-5 h-5" /> Child Development Advocate
                 </div>
                 <div className="flex items-center gap-2 text-gray-700">
-                  <Brain className="text-primary w-5 h-5" /> Expert-led facility
+                  <Sparkles className="text-primary w-5 h-5" /> Passionate About Play
                 </div>
               </div>
             </div>
@@ -170,7 +173,7 @@ export default function Home() {
               { title: "Soft Play Zone", desc: "Safe climbing and exploration for gross motor skills.", color: "bg-blue-100", img: "https://images.unsplash.com/photo-1545558014-8692077e9b5c?q=80&w=2070&auto=format&fit=crop" },
               { title: "Creative Corner", desc: "Arts and crafts to unleash imagination.", color: "bg-pink-100", img: "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?q=80&w=2070&auto=format&fit=crop" },
               { title: "STEM Discovery", desc: "Hands-on learning and fun experiments.", color: "bg-yellow-100", img: "https://plus.unsplash.com/premium_photo-1681997232231-15f5c7885b54?q=80&w=2070&auto=format&fit=crop" },
-              { title: "Sensory Play", desc: "Interactive tactile experiences for neural development.", color: "bg-purple-100", img: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=2038&auto=format&fit=crop" },
+              { title: "Sensory Play", desc: "Interactive tactile experiences for sensory development.", color: "bg-purple-100", img: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=2038&auto=format&fit=crop" },
               { title: "Toddler Area", desc: "Dedicated, extra-safe zone for the littlest ones.", color: "bg-green-100", img: "https://plus.unsplash.com/premium_photo-1683141209355-6b5d929783f9?q=80&w=2070&auto=format&fit=crop" },
               { title: "Role Play Village", desc: "Miniature real-world setups for social skills.", color: "bg-orange-100", img: "https://plus.unsplash.com/premium_photo-1663040316499-1383792cb002?q=80&w=2070&auto=format&fit=crop" }
             ].map((activity, i) => (
@@ -285,7 +288,7 @@ export default function Home() {
                 <Sparkles className="text-secondary" />
                 Kiddytopia
               </span>
-              <p className="text-gray-400 mb-6">Where Learning, Play, and Adventure Come Together in a safe, expert-designed environment.</p>
+              <p className="text-gray-400 mb-6">Where Learning, Play, and Adventure Come Together in a safe, thoughtfully designed environment.</p>
             </div>
             
             <div>
